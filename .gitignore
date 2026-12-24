@@ -1,0 +1,28 @@
+# 凭据与密钥（禁止提交）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*_token.txt
+weiyun_token.txt
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# 运行与构建产物
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.log
+
+# WorkBuddy 本地缓存
+.workbuddy/
